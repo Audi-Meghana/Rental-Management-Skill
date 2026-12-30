@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MyHome Rental Finder
 
 ## Overview
@@ -102,3 +103,7 @@ The skill does not generate fake property listings or guarantee property availab
 ## License
 
 This project is intended for the MyHome Rental Finder skill and its related development and distribution.
+=======
+# myhome-rental-management-skill-
+The system is designed to simplify rental property management by organizing property information, tenant details, rental agreements, payments, and property-related activities.
+>>>>>>> a55bd155d272c62280a411d1ce52071783aad4b0
